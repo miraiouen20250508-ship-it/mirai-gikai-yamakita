@@ -1,0 +1,34 @@
+name: unzip-temp
+on:
+  push:
+    branches: [develop]
+    paths: ['.github/workflows/ci.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - name: Extract zip and push repo contents
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/extract
+          mkdir -p /tmp/extract
+          unzip -q yamakita-site.zip -d /tmp/extract
+          ls -la /tmp/extract
+          test -d /tmp/extract/repo
+          test -d /tmp/extract/repo/web
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a /tmp/extract/repo/. ./
+          ls -la
+          ls -la .github/workflows || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "feat: import mirai-gikai-yamakita site"
+          git push origin HEAD:develop
