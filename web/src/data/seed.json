@@ -1,0 +1,1566 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "山北町議会の令和8年は、定例会4回（3月・6月・9月・12月）と臨時会3回（5月・7月・11月）の計7会期です。令和9年3月定例会は開催予定としてのみ触れています。\n3月は一般会計当初予算54億5,800万円（前年度比−3.0%、全会計合計94億6,042万9千円）と乳児等通園支援の新規条例などを可決しました。挙手多数は令和7年度補正予算2件のみで、他は挙手全員です。6月は記号式投票条例を廃止し、観光客モラル向上による環境・水源保全の条例制定を求める陳情は継続審査となりました。6月30日に石田照子・児玉洋一両議員が辞職し、石田氏は7月12日の町長選挙で当選して7月22日に町長に就任、7月31日臨時会で所信表明がありました。9月は令和7年度決算11件を全て認定し、擁壁補強・復旧助成の請願と上記陳情を採択、特別市制度の法制化に関する慎重な議論を求める意見書を可決しました。12月は条例改正7件と補正予算などを全て挙手全員で可決しました。\n公式一覧掲載は報告・発議・認定・請願・陳情（卓上配布17件含む）・選挙等を含め計128件で、否決・不認定・不採択は確認できませんでした。議員別・会派別賛否は公表されておらず「挙手全員／挙手多数」表記のみのため、賛否表は作っていません。一般質問は3月5人・9月6人・12月6人の延べ17人で、6月定例会は日程に一般質問の記載がありません（理由は未確認）。代表質問の掲載は確認できませんでした。12月定例会・11月臨時会の会議録は調査時点で未掲載のため、12月一般質問は通告項目のみ掲載しています。3月・9月の答弁要旨は会議録PDF公表済みですが一部未抽出のため、確認できた範囲のみ掲載しています。",
+  "sessions": [
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第1回定例会",
+      "type": "定例会",
+      "startDate": "2026-03-04",
+      "endDate": "2026-03-18",
+      "status": "held",
+      "overview": "一般質問5人、乳児等通園支援の新規条例、当初予算など44件。挙手多数は令和7年度補正予算2件のみで、他は挙手全員。",
+      "notes": "答弁要旨は会議録PDF公表済みだが本調査では一部未抽出のため、確認できた範囲のみ掲載。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "議案第1号",
+          "title": "山北町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "議案第2号",
+          "title": "山北町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "議案第3号",
+          "title": "山北町議会議員及び山北町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "議案第4号",
+          "title": "山北町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第5号",
+          "title": "山北町職員の給与に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第6号",
+          "title": "山北町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第7号",
+          "title": "山北町職員の旅費に関する条例の全部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第8号",
+          "title": "山北町介護保険給付費基金条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第9号",
+          "title": "山北町国民健康保険税条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第10号",
+          "title": "山北町国民健康保険税条例の一部を改正する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第11号",
+          "title": "山北町介護保険条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第12号",
+          "title": "山北町地域密着型サービスに関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第13号",
+          "title": "山北町下水道条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第14号",
+          "title": "山北町水道事業給水条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第15号",
+          "title": "山北町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第16号",
+          "title": "令和7年度山北町一般会計補正予算（第7号）",
+          "result": "原案可決（挙手多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手多数と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第17号",
+          "title": "令和7年度山北町国民健康保険事業特別会計補正予算（第4号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第18号",
+          "title": "令和7年度山北町後期高齢者医療特別会計補正予算（第3号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第19号",
+          "title": "令和7年度山北町介護保険事業特別会計補正予算（第4号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第20号",
+          "title": "令和7年度山北町商品券特別会計補正予算（第3号）",
+          "result": "原案可決（挙手多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手多数と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第21号",
+          "title": "令和8年度山北町一般会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "令和8年度一般会計当初予算54億5,800万円（前年度比1億7,000万円・3.0%減）。一般会計・8特別会計・2企業会計合計94億6,042万9千円（1.7%減）。第6次総合計画を基本に子ども・子育て支援、DX・GX推進を重点とした編成（公式当初予算概要・施政方針）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第22号",
+          "title": "令和8年度山北町国民健康保険事業特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第23号",
+          "title": "令和8年度山北町後期高齢者医療特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "議案第24号",
+          "title": "令和8年度山北町町設置型浄化槽事業特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "議案第25号",
+          "title": "令和8年度山北町山北財産区特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "議案第26号",
+          "title": "令和8年度山北町共和財産区特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "議案第27号",
+          "title": "令和8年度山北町三保財産区特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-28",
+          "number": "議案第28号",
+          "title": "令和8年度山北町介護保険事業特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-29",
+          "number": "議案第29号",
+          "title": "令和8年度山北町商品券特別会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-30",
+          "number": "議案第30号",
+          "title": "令和8年度山北町水道事業会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "令和8年度水道事業会計予算総額3億3,744万円（前年度比4.5%減、施政方針）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-31",
+          "number": "議案第31号",
+          "title": "令和8年度山北町下水道事業会計予算",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "令和8年度下水道事業会計予算総額6億3,306万8千円（前年度比0.7%増、施政方針）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-32",
+          "number": "議案第32号",
+          "title": "指定管理者（公募施設）の指定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-33",
+          "number": "議案第33号",
+          "title": "指定管理者（非公募施設）の指定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-34",
+          "number": "議案第34号",
+          "title": "山北町固定資産評価審査委員会委員の選任について",
+          "result": "同意（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-35",
+          "number": "議案第35号",
+          "title": "山北町教育委員会委員の任命について",
+          "result": "同意（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-36",
+          "number": "議案第36号",
+          "title": "山北町人権擁護委員の推薦について",
+          "result": "同意（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-37",
+          "number": "議案第37号",
+          "title": "山北町山北財産区管理会委員の選任について",
+          "result": "同意（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-38",
+          "number": "発議第1号",
+          "title": "山北町議会委員会条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-39",
+          "number": "発議第2号",
+          "title": "山北町議会会議規則の一部を改正する規則の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-40",
+          "number": "発議第3号",
+          "title": "山北町議会傍聴規則の一部を改正する規則の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-41",
+          "number": "―",
+          "title": "南足柄市山北町開成町一部事務組合議会議員の選挙について",
+          "result": "指名推薦",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-03-regular1-42",
+          "number": "報告第1号",
+          "title": "専決処分の承認について（令和7年度山北町一般会計補正予算（第6号））",
+          "result": "承認（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-03-regular1-43",
+          "number": "報告第2号",
+          "title": "令和8年度山北町土地開発公社事業計画及び予算について",
+          "result": "報告のみ",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-03-regular1-44",
+          "number": "―",
+          "title": "臓器移植に関わる不正な臓器取引や移植目的の渡航等を防止し、国民が知らずに犯罪に巻き込まれることを防ぐための環境整備等を求める意見書提出の陳情",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007119.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "和田成功",
+          "kind": "一般質問",
+          "topic": "実効性のある住環境整備を",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007194.html",
+          "answerSummary": "会議録で確認できた範囲：空き家バンクは平成21年度から令和6年度まで登録延べ295件・成約263件（対象526人）、令和6年度は登録17件・成約23件と答弁。第6次総合計画・第4次土地利用計画では将来人口8,100人、社会増減ゼロ目標、住宅供給は新規82戸・空き家活用82戸の計164戸を推進。水上地区土地利用基本構想を策定中で、減災・交通ネットワーク・多彩な住宅供給を位置づけ、公表後に整備基本計画を策定し事業化を進める想定と答弁。"
+        },
+        {
+          "member": "高橋純子",
+          "kind": "一般質問",
+          "topic": "ICT教育のさらなる充実を",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007194.html"
+        },
+        {
+          "member": "瀬戸伸二",
+          "kind": "一般質問",
+          "topic": "山北町の農業再生に向けて",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007194.html"
+        },
+        {
+          "member": "冨田陽子",
+          "kind": "一般質問",
+          "topic": "森林整備、その先は",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007194.html"
+        },
+        {
+          "member": "遠藤和秀",
+          "kind": "一般質問",
+          "topic": "町長の進退を問う",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007194.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.yamakita.kanagawa.jp/0000007119.html"
+      ]
+    },
+    {
+      "id": "2026-05-extra1",
+      "name": "令和8年第1回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-15",
+      "status": "held",
+      "overview": "川村小学校B棟長寿命化改修工事など契約案件を含む7件。",
+      "notes": "議員別・会派別賛否は公式公表がないため、公式表記（挙手全員／挙手多数）のみ掲載しています。",
+      "bills": [
+        {
+          "id": "2026-05-extra1-1",
+          "number": "議案第38号",
+          "title": "令和8年度山北町立川村小学校B棟長寿命化改修工事請負契約の締結について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007229.html",
+          "summary": "川村小学校B棟長寿命化改修工事請負契約。当初契約額2億790万円（第2回臨時会会議録で確認）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-05-extra1-2",
+          "number": "議案第39号",
+          "title": "令和8年度山北町立小中学校体育館空調設備整備工事請負契約の締結について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007229.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-05-extra1-3",
+          "number": "議案第40号",
+          "title": "令和8年度学習者用GIGA端末物品購入契約の締結について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007229.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-05-extra1-4",
+          "number": "報告第3号",
+          "title": "専決処分の承認について（山北町税条例の一部を改正する条例の制定について）",
+          "result": "承認（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007229.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-05-extra1-5",
+          "number": "報告第4号",
+          "title": "専決処分の承認について（山北町国民健康保険税条例の一部を改正する条例の制定について）",
+          "result": "承認（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007229.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-05-extra1-6",
+          "number": "報告第5号",
+          "title": "専決処分の承認について（山北町介護保険条例の一部を改正する条例の制定について）",
+          "result": "承認（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007229.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-05-extra1-7",
+          "number": "報告第6号",
+          "title": "専決処分の承認について（令和7年度山北町一般会計補正予算（第8号））",
+          "result": "承認（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007229.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.yamakita.kanagawa.jp/0000007229.html"
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第2回定例会",
+      "type": "定例会",
+      "startDate": "2026-06-09",
+      "endDate": "2026-06-10",
+      "status": "held",
+      "overview": "記号式投票条例の廃止、補正予算、陳情付託など16件。一般質問は日程に記載なし。観光客モラル条例制定を求める陳情は継続審査。",
+      "notes": "一般質問が行われなかった理由は未確認。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "議案第41号",
+          "title": "山北町印鑑条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "出入国管理及び難民認定法等の一部改正に伴う印鑑条例改正（議会だよりNo.226）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "議案第42号",
+          "title": "山北町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "消防団員等の公務災害補償の損害補償基準政令改正に伴う改正。会議録では第18条の31万5,000円を33万円に改める内容。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "議案第43号",
+          "title": "山北町記号式投票に関する条例を廃止する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "記号式投票用紙を廃止するため条例を廃止。令和8年執行の町長選挙から適用（議会だよりNo.226）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "議案第44号",
+          "title": "令和8年度山北町一般会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "一般会計補正予算（第1号）。20万円追加し総額54億5,820万円（会議録・議会だよりNo.226）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "議案第45号",
+          "title": "動産の取得について（消防ポンプ自動車）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第46号",
+          "title": "動産の取得について（IP無線機）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "議案第47号",
+          "title": "山北町人権擁護委員の推薦について",
+          "result": "同意（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "議案第48号",
+          "title": "山北町監査委員の選任について",
+          "result": "同意（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "報告第7号",
+          "title": "令和7年度山北町一般会計繰越明許費繰越計算書の報告について",
+          "result": "報告のみ",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "報告第8号",
+          "title": "令和7年度山北町商品券特別会計繰越明許費繰越計算書の報告について",
+          "result": "報告のみ",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "報告第9号",
+          "title": "令和7年度山北町土地開発公社事業報告及び決算報告について",
+          "result": "報告のみ",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "陳情第1号",
+          "title": "観光客のモラル向上による環境及び水源保全と住民の生活を守るための条例制定を求める陳情書",
+          "result": "継続審査（総務環境常任委員会付託）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "観光客モラル向上による環境・水源保全と住民生活を守る条例制定を求める陳情。総務環境常任委員会付託、継続審査となった（9月定例会で採択）。"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "―",
+          "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "―",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "―",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-06-regular2-16",
+          "number": "―",
+          "title": "豊かな学びの実現にむけた教職員定数改善及び教育予算増額をはかるための2027年度政府予算に係る意見書採択の陳情について",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007244.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.yamakita.kanagawa.jp/0000007244.html"
+      ]
+    },
+    {
+      "id": "2026-07-extra2",
+      "name": "令和8年第2回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-07-31",
+      "endDate": "2026-07-31",
+      "status": "held",
+      "overview": "新町長の所信表明、一般会計補正予算（第2号）、川村小学校工事契約変更など3件。",
+      "notes": "議員別・会派別賛否は公式公表がないため、公式表記（挙手全員／挙手多数）のみ掲載しています。",
+      "bills": [
+        {
+          "id": "2026-07-extra2-1",
+          "number": "議案第49号",
+          "title": "令和8年度山北町一般会計補正予算（第2号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007335.html",
+          "summary": "一般会計補正予算（第2号）。3,937万2,000円追加し総額54億9,757万2,000円（会議録）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-07-extra2-2",
+          "number": "議案第50号",
+          "title": "工事請負契約の変更について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007335.html",
+          "summary": "川村小学校B棟長寿命化改修工事の契約変更。物価高騰・資材単価増に伴い契約金額2億790万円を2億1,357万7,920円に変更（会議録）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-07-extra2-3",
+          "number": "―",
+          "title": "議会運営委員会委員の補充選任について",
+          "result": "補充選任（冨田陽子議員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007335.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.yamakita.kanagawa.jp/0000007335.html"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会",
+      "type": "定例会",
+      "startDate": "2026-09-02",
+      "endDate": "2026-09-11",
+      "status": "held",
+      "overview": "一般質問6人、令和7年度決算認定11件、請願・陳情各1件採択、特別市制度に関する意見書など30件。",
+      "notes": "答弁要旨は会議録PDF公表済みだが本調査では未抽出のため通告項目のみ掲載。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "認定第1号",
+          "title": "令和7年度山北町一般会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "令和7年度一般会計決算。歳入61億4,255万円（前年度比1.0%減）、歳出60億3,259万円（0.5%増）、歳入歳出差引1億996万円（広報やまきた令和8年10月号決算概要）。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "認定第2号",
+          "title": "令和7年度山北町国民健康保険事業特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "認定第3号",
+          "title": "令和7年度山北町後期高齢者医療特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "認定第4号",
+          "title": "令和7年度山北町町設置型浄化槽事業特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "認定第5号",
+          "title": "令和7年度山北町山北財産区特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "認定第6号",
+          "title": "令和7年度山北町共和財産区特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "認定第7号",
+          "title": "令和7年度山北町三保財産区特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "認定第8号",
+          "title": "令和7年度山北町介護保険事業特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "認定第9号",
+          "title": "令和7年度山北町商品券特別会計歳入歳出決算認定について",
+          "result": "認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "認定第10号",
+          "title": "令和7年度山北町水道事業会計利益の処分及び決算の認定について",
+          "result": "可決・認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "認定第11号",
+          "title": "令和7年度山北町下水道事業会計利益の処分及び決算の認定について",
+          "result": "可決・認定（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "議案第51号",
+          "title": "財政状況の作成及び公表に関する条例の全部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "議案第52号",
+          "title": "令和8年度山北町一般会計補正予算（第3号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "議案第53号",
+          "title": "令和8年度山北町国民健康保険事業特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "議案第54号",
+          "title": "令和8年度山北町後期高齢者医療特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "議案第55号",
+          "title": "令和8年度山北町町設置型浄化槽事業特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "議案第56号",
+          "title": "令和8年度山北町山北財産区特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "議案第57号",
+          "title": "令和8年度山北町共和財産区特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "議案第58号",
+          "title": "令和8年度山北町三保財産区特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "議案第59号",
+          "title": "令和8年度山北町介護保険事業特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "議案第60号",
+          "title": "令和8年度山北町商品券特別会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "議案第61号",
+          "title": "令和8年度山北町水道事業会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "発議第4号",
+          "title": "特別市制度の法制化に関する慎重な議論を求める意見書の提出について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "特別市制度の法制化に関する慎重な議論を求める意見書の提出。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "報告第10号",
+          "title": "令和7年度山北町の健全化判断比率及び資金不足比率の報告について",
+          "result": "報告のみ",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-09-regular3-25",
+          "number": "請願第1号",
+          "title": "擁壁の補強及び擁壁崩落時の復旧に係る助成制度の創設についての請願",
+          "result": "採択（請願審査特別委員会付託）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "擁壁補強・崩落時復旧への助成制度創設を求める請願。請願審査特別委員会付託のうえ採択。"
+        },
+        {
+          "id": "2026-09-regular3-26",
+          "number": "陳情第1号",
+          "title": "観光客のモラル向上による環境及び水源保全と住民の生活を守るための条例制定を求める陳情書（令和8年第2回定例会継続審査案件）",
+          "result": "採択（総務環境常任委員会付託）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "観光客モラル向上による環境・水源保全と住民生活を守る条例制定を求める陳情。6月定例会で継続審査、9月定例会で採択。"
+        },
+        {
+          "id": "2026-09-regular3-27",
+          "number": "―",
+          "title": "令和9年度における「障害者の医療費助成制度」についての陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-09-regular3-28",
+          "number": "―",
+          "title": "令和9年度における「透析患者の通院への助成」についての陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-09-regular3-29",
+          "number": "―",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-09-regular3-30",
+          "number": "―",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000006926.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "和田成功",
+          "kind": "一般質問",
+          "topic": "災害レジリエンスの高いまちづくりを",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007426.html"
+        },
+        {
+          "member": "高橋純子",
+          "kind": "一般質問",
+          "topic": "若者を惹きつけるまちづくりの推進を",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007426.html"
+        },
+        {
+          "member": "瀬戸伸二",
+          "kind": "一般質問",
+          "topic": "「消滅可能性自治体」解消へ",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007426.html"
+        },
+        {
+          "member": "府川輝夫",
+          "kind": "一般質問",
+          "topic": "水上地区土地利用基本構想の実現に向けた町長の考えは",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007426.html"
+        },
+        {
+          "member": "冨田陽子",
+          "kind": "一般質問",
+          "topic": "町長所信表明の詳細を問う",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007426.html"
+        },
+        {
+          "member": "大野徹也",
+          "kind": "一般質問",
+          "topic": "町長の所信表明を問う",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007426.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.yamakita.kanagawa.jp/0000006926.html"
+      ]
+    },
+    {
+      "id": "2026-11-extra3",
+      "name": "令和8年第3回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-24",
+      "status": "held",
+      "overview": "職員給与関係条例改正と補正予算など8件、全て挙手全員。",
+      "notes": "会議録は調査時点で未掲載。",
+      "bills": [
+        {
+          "id": "2026-11-extra3-1",
+          "number": "議案第62号",
+          "title": "山北町一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-11-extra3-2",
+          "number": "議案第63号",
+          "title": "山北町職員の給与に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-11-extra3-3",
+          "number": "議案第64号",
+          "title": "山北町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-11-extra3-4",
+          "number": "議案第65号",
+          "title": "令和8年度山北町一般会計補正予算（第4号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-11-extra3-5",
+          "number": "議案第66号",
+          "title": "令和8年度山北町国民健康保険事業特別会計補正予算（第2号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-11-extra3-6",
+          "number": "議案第67号",
+          "title": "令和8年度山北町介護保険事業特別会計補正予算（第2号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-11-extra3-7",
+          "number": "議案第68号",
+          "title": "令和8年度山北町水道事業会計補正予算（第2号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-11-extra3-8",
+          "number": "議案第69号",
+          "title": "令和8年度山北町下水道事業会計補正予算（第1号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007478.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.yamakita.kanagawa.jp/0000007478.html"
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年第4回定例会",
+      "type": "定例会",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-09",
+      "status": "held",
+      "overview": "一般質問6人、条例改正7件・補正予算4件・選挙など20件、全て挙手全員（選挙は指名推薦）。",
+      "notes": "会議録未掲載のため一般質問は通告項目のみ。条例改正の詳細内容は未確認。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-1",
+          "number": "議案第70号",
+          "title": "山北町有施設使用条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-2",
+          "number": "議案第71号",
+          "title": "山北町公共施設整備基金に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-3",
+          "number": "議案第72号",
+          "title": "山北町国民健康保険条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-4",
+          "number": "議案第73号",
+          "title": "山北町健康福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-5",
+          "number": "議案第74号",
+          "title": "山北町廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-6",
+          "number": "議案第75号",
+          "title": "山北町下水道条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-7",
+          "number": "議案第76号",
+          "title": "山北町水道事業給水条例の一部を改正する条例の制定について",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-8",
+          "number": "議案第77号",
+          "title": "令和8年度山北町一般会計補正予算（第5号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-9",
+          "number": "議案第78号",
+          "title": "令和8年度山北町国民健康保険事業特別会計補正予算（第3号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-10",
+          "number": "議案第79号",
+          "title": "令和8年度山北町後期高齢者医療特別会計補正予算（第2号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-11",
+          "number": "議案第80号",
+          "title": "令和8年度山北町介護保険事業特別会計補正予算（第3号）",
+          "result": "原案可決（挙手全員）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。",
+          "vote": "挙手全員と公表（議員別・会派別賛否は公表なし）"
+        },
+        {
+          "id": "2026-12-regular4-12",
+          "number": "―",
+          "title": "南足柄市外二ケ町組合議会議員の選挙について",
+          "result": "指名推薦",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-13",
+          "number": "―",
+          "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-14",
+          "number": "―",
+          "title": "奥山再生についての陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-15",
+          "number": "―",
+          "title": "神奈川県に奥山再生を求める意見書提出についての陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-16",
+          "number": "―",
+          "title": "日本政府に奥山再生を求める意見書提出についての陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-17",
+          "number": "―",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-18",
+          "number": "―",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-19",
+          "number": "―",
+          "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        },
+        {
+          "id": "2026-12-regular4-20",
+          "number": "―",
+          "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める陳情書",
+          "result": "卓上配布",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html",
+          "summary": "公式の提出議題一覧に掲載された件名のとおりです。詳細な内容は公式資料で確認できた範囲を超えるため、ここでは件名と審議結果のみ掲載しています。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "和田成功",
+          "kind": "一般質問",
+          "topic": "一貫した学びと育ちの深化を",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html"
+        },
+        {
+          "member": "高橋純子",
+          "kind": "一般質問",
+          "topic": "農地を守り地域をつなぐ仕組みづくりを",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html"
+        },
+        {
+          "member": "池谷仁宏",
+          "kind": "一般質問",
+          "topic": "まちの魅力を活用した取り組みを",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html"
+        },
+        {
+          "member": "大野徹也",
+          "kind": "一般質問",
+          "topic": "課題解決に向けた取り組みの進捗は",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html"
+        },
+        {
+          "member": "冨田陽子",
+          "kind": "一般質問",
+          "topic": "生涯学習センターの更なる充実を／「町長と語ろうまちづくり」の今後は",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html"
+        },
+        {
+          "member": "府川輝夫",
+          "kind": "一般質問",
+          "topic": "地方税等の徴収向上にむけた業務改善を",
+          "sourceUrl": "https://www.town.yamakita.kanagawa.jp/0000007480.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.yamakita.kanagawa.jp/0000007480.html"
+      ]
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年第1回定例会",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "開催予定としてのみ触れ、資料は入れていません。",
+      "bills": [],
+      "questions": []
+    }
+  ],
+  "members": [
+    {
+      "name": "和田成功",
+      "role": "副議長",
+      "faction": "無所属",
+      "note": "議席1番・当選2回"
+    },
+    {
+      "name": "池谷仁宏",
+      "role": "議員",
+      "faction": "無所属",
+      "note": "議席2番・当選1回"
+    },
+    {
+      "name": "瀬戸伸二",
+      "role": "監査委員",
+      "faction": "無所属",
+      "note": "議席3番・当選2回"
+    },
+    {
+      "name": "高橋純子",
+      "role": "議員",
+      "faction": "無所属",
+      "note": "議席4番・当選1回"
+    },
+    {
+      "name": "大野徹也",
+      "role": "議員",
+      "faction": "無所属",
+      "note": "議席6番・当選2回"
+    },
+    {
+      "name": "冨田陽子",
+      "role": "議員",
+      "faction": "無所属",
+      "note": "議席7番・当選2回"
+    },
+    {
+      "name": "府川輝夫",
+      "role": "議員",
+      "faction": "無所属",
+      "note": "議席8番・当選4回"
+    },
+    {
+      "name": "熊澤友子",
+      "role": "議員",
+      "faction": "公明党",
+      "note": "議席9番・当選5回"
+    },
+    {
+      "name": "遠藤和秀",
+      "role": "議員",
+      "faction": "無所属",
+      "note": "議席10番・当選2回"
+    },
+    {
+      "name": "瀬戸恵津子",
+      "role": "議長",
+      "faction": "無所属",
+      "note": "議席12番・当選6回"
+    }
+  ],
+  "memberNote": "定数12人・現員10人・欠員2人（議席5番・11番。石田照子・児玉洋一両議員が令和8年6月30日に辞職）。議長・瀬戸恵津子、副議長・和田成功、監査委員・瀬戸伸二（令和8年7月31日現在）。任期は令和5年5月1日〜令和9年4月30日。党派は熊澤友子議員のみ公明党で他は無所属、会派の公式掲載は確認できませんでした。",
+  "sources": [
+    {
+      "label": "山北町公式サイト 定例会・臨時会（令和8年）",
+      "url": "https://www.town.yamakita.kanagawa.jp/category/14-2-13-0-0.html"
+    },
+    {
+      "label": "山北町公式サイト 会議録一覧",
+      "url": "https://www.town.yamakita.kanagawa.jp/category/14-3-0-0-0.html"
+    },
+    {
+      "label": "山北町公式サイト 議員名簿",
+      "url": "https://www.town.yamakita.kanagawa.jp/0000007262.html"
+    },
+    {
+      "label": "山北町公式サイト 議会の構成",
+      "url": "https://www.town.yamakita.kanagawa.jp/0000007283.html"
+    }
+  ]
+}
