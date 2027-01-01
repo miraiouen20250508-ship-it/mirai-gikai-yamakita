@@ -20,8 +20,8 @@ export const OFFICIAL_COUNCIL_URL =
   "https://www.town.yamakita.kanagawa.jp/category/14-2-13-0-0.html";
 
 /** 最終更新日と次回更新予定日（毎週の確認に合わせる） */
-export const LAST_UPDATED = "2026年12月27日";
-export const NEXT_UPDATE = "2027年1月3日";
+export const LAST_UPDATED = "2027年1月1日";
+export const NEXT_UPDATE = "2027年1月8日";
 
 export const DISCLAIMER =
   "これは政党チームみらいが運営しているものではありません。個人が非公式に運営するサイトです。";
